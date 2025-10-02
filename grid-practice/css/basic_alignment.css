@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: .5rem;
+    grid-auto-rows: fit-content;
+}
+.item{
+    background-color: chartreuse;
+    border: thin solid black;
+}
